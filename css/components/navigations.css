@@ -1,0 +1,90 @@
+/* Навигационное меню */
+.menu {
+    align-items: center;
+    background-color: var(--lightgrey);
+    display: none;
+    height: 100%;
+    justify-content: center;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9;
+}
+
+.menu-title {
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-bold);
+}
+
+.menu-description {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    margin-top: 10px;
+}
+
+.menu__list {
+    display: grid;
+    grid-gap: 15px;
+
+    & a {
+        align-items: center;
+        background-color: var(--white);
+        border-radius: var(--boder-radius);
+        box-shadow: var(--box-shadow-small);
+        color: var(--black);
+        display: grid;
+        grid-gap: 0 15px;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        padding: 30px 40px;
+        text-decoration: none;
+        transition: var(--transition-all);
+
+        & i {
+            font-size: var(--font-size-medium);
+        }
+
+        &:hover {
+            background-color: var(--blue);
+            box-shadow: var(--box-shadow-large);
+            color: var(--white);
+            transform: scale(1.05);
+        }
+    }
+}
+
+.logout-link {
+    background-color: var(--white);
+    border-radius: var(--boder-radius);
+    bottom: 20px;
+    box-shadow: var(--box-shadow-small);
+    color: var(--black);
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold);
+    left: 50%;
+    padding: 20px 35px;
+    position: absolute;
+    text-align: center;
+    text-decoration: none;
+    transform: translateX(-50%);
+    transition: var(--transition-all), var(--transition-transform);
+    white-space: nowrap;
+    width: auto;
+
+    &:hover {
+        background-color: var(--blue);
+        box-shadow: var(--box-shadow-large);
+        color: var(--white);
+        transform: translateX(-50%) scale(1.05);
+
+        & i {
+            transform: translateX(50%);
+        }
+    }
+
+    & i {
+        margin-left: 10px;
+        transition: var(--transition-transform);
+    }
+}

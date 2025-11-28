@@ -1,0 +1,17 @@
+/* Окно ошибок */
+.error-message {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 25px;
+    opacity: 0;
+    color: var(--white);
+    background-color: var(--red);
+    transition: var(--transition-opacity);
+    text-align: center;
+
+    &.visible {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,101 @@
+/* Кнопки */
+.button {
+    background-color: var(--blue);
+    border-radius: var(--boder-radius);
+    color: var(--white);
+    cursor: pointer;
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold);
+    padding: 25px 75px;
+    transition: var(--transition-all);
+    white-space: nowrap;
+
+    &:hover {
+        box-shadow: var(--box-shadow-large);
+        transform: scale(1.05);
+    }
+
+    &:hover i {
+        transform: translateX(50%);
+    }
+
+    & i {
+        padding-left: 10px;
+        transition: var(--transition-transform);
+    }
+}
+
+/* Кнопка в форме */
+.form__button {
+    width: 100%;
+}
+
+/* Кнопка-гамбургер для вызова меню */
+.menu-button {
+    height: 50px;
+    left: 30px;
+    padding: 0;
+    position: fixed;
+    top: 30px;
+    width: 50px;
+    z-index: 10;
+
+    &:hover i {
+        transform: none;
+    }
+
+    & i {
+        padding: 0;
+        transition: var(--transition-transform);
+
+        &.fa-bars {
+            transform: rotate(0deg);
+        }
+
+        &.fa-times {
+            transform: rotate(90deg);
+        }
+    }
+}
+
+/* Кнопки на странице История печати маркировки */
+.history__delete-button,
+.history__delete-button--disabled {
+    font-size: var(--font-size-small);
+    padding: 10px 20px;
+    position: absolute;
+    right: 10px;
+    top: 8px;
+}
+
+.history__delete-button--disabled {
+    background: none;
+    border: var(--border) var(--lightgrey);
+    border-radius: var(--boder-radius);
+    color: var(--darkgrey);
+    font-weight: var(--font-weight-regular);
+    right: 59px;
+    top: auto;
+}
+
+/* Кнопки в модальном окне */
+.modal__button--confirm {
+    font-size: var(--font-size-small);
+    color: var(--white);
+    background: var(--blue);
+    padding: 15px 35px;
+}
+
+.modal__button--cancel {
+    font-size: var(--font-size-small);
+    border: var(--border) var(--lightgrey);
+    background: var(--white);
+    color: var(--black);
+    padding: 15px 35px;
+
+    &:hover {
+        border: var(--border) transparent;
+        background: var(--white);
+        box-shadow: var(--box-shadow-small);
+    }
+}

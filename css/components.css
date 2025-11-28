@@ -1,0 +1,168 @@
+/* Кнопки */
+.button,
+.modal-button,
+.delete-button,
+.menu-btn {
+    border-radius: var(--boder-radius);
+    background-color: var(--blue);
+    cursor: pointer;
+    transition: var(--transition-all);
+    font-weight: var(--font-weight-bold);
+}
+
+.button {
+    padding: 25px 75px;
+    color: var(--white);
+    font-size: var(--font-size-medium);
+}
+
+.button:hover {
+    box-shadow: var(--box-shadow-large);
+    transform: scale(1.05);
+}
+
+.button i {
+    padding-left: 10px;
+    transition: var(--transition-transform);
+}
+
+.button:hover i {
+    transform: translateX(50%);
+}
+
+/* Кнопки - модальное окно */
+.modal-button {
+    padding: 14px 30px;
+}
+
+.modal-button:hover {
+    box-shadow: var(--box-shadow-small);
+    transform: scale(1.1);
+}
+
+#confirm-delete {
+    color: var(--white);
+    background: var(--blue);
+}
+
+#cancel-delete {
+    border: var(--border) var(--lightgrey);
+    background: var(--white);
+}
+
+#cancel-delete:hover {
+    border: var(--border) transparent;
+    background: var(--white);
+    box-shadow: var(--box-shadow-small);
+}
+
+/* Кнопки - страница история печати  */
+.delete-button {
+    padding: 15px 25px;
+    color: var(--white);
+    font-size: var(--font-size-small);
+}
+
+.delete-button:disabled {
+    border: var(--border) var(--lightgrey);
+    color: var(--darkgrey);
+    background: var(--white);
+    cursor: not-allowed;
+}
+
+.history-item:first-of-type .delete-button {
+    background-color: var(--blue);
+}
+
+.history-item:first-of-type .delete-button:hover {
+    transform: scale(1.1);
+}
+
+/* Кнопки меню */
+.menu-btn {
+    position: fixed;
+    z-index: 10;
+    top: 30px;
+    left: 30px;
+    width: 50px;
+    height: 50px;
+    color: var(--white);
+    font-size: var(--font-size-small);
+}
+
+.menu-btn:hover {
+    box-shadow: var(--box-shadow-large);
+    transform: scale(1.1);
+}
+
+.menu-btn .fa-bars,
+.menu-btn .fa-times,
+.menu-btn i {
+    transition: var(--transition-transform);
+}
+
+.menu-btn i.fa-bars {
+    transform: rotate(0deg);
+}
+
+.menu-btn i.fa-times {
+    transform: rotate(90deg);
+}
+
+/* Форма */
+.form {
+    display: grid;
+    min-width: 425px;
+    box-sizing: border-box;
+    padding: 50px;
+    border-radius: var(--boder-radius);
+    background-color: var(--white);
+    box-shadow: var(--box-shadow-small);
+}
+
+.form input,
+.form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 18px;
+    border: var(--border) var(--lightgrey);
+    border-radius: var(--boder-radius);
+    color: var(--black);
+    transition: var(--transition-border);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-regular);
+}
+
+.form input:hover,
+.form select:hover,
+.form input:focus,
+.form select:focus {
+    border-color: var(--grey);
+    outline: none;
+}
+
+.form select {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></svg>') no-repeat right 20px center/15px var(--white);
+    cursor: pointer;
+    appearance: none;
+}
+
+.input-container {
+    display: grid;
+    margin: 40px 0 40px;
+    grid-gap: 15px;
+}
+
+option {
+    font-weight: 500;
+}
+
+input::placeholder {
+    opacity: 1;
+    color: var(--black);
+    font-weight: var(--font-weight-regular);
+}
+
+input:focus::placeholder {
+    color: transparent;
+}

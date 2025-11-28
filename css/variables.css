@@ -1,0 +1,40 @@
+:root {
+    /* Цвета */
+    --blue: #1355ff;
+    --white: #fff;
+    --darkgrey: #687899;
+    --grey: #dce3fc;
+    --lightgrey: #f7f9ff;
+    --black: #000;
+    --red: #ff5252;
+
+    /* Тени */
+    --box-shadow: 0 15px 30px #1355ff0f;
+    --box-shadow-hover: 0 15px 30px #6590ff8c;
+
+    --box-shadow-small: 0 15px 30px #1355ff0f;
+    --box-shadow-large: 0 15px 30px #6590ff8c;
+
+    /* Обводка */
+    --border: 2px solid;
+    --boder-radius: 10px;
+
+    /* Шрифты */
+    --font-family: "Gilroy", Arial, sans-serif;
+
+    --font-size-h1: 32px;
+    --font-size-h2: 24px;
+
+    --font-size-small: 16px;
+    --font-size-medium: 18px;
+    --font-size-large: 20px;
+
+    --font-weight-regular: 500;
+    --font-weight-bold: 600;
+
+    /* Анимации */
+    --transition-all: all 0.5s ease;
+    --transition-border: border 0.5s ease;
+    --transition-opacity: opacity 0.5s ease-in-out;
+    --transition-transform: transform 0.5s ease;
+}

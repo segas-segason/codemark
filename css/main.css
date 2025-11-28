@@ -1,0 +1,22 @@
+/* Основной файл css */
+@import url("reset.css");
+@import url("variables.css");
+@import url("base.css");
+
+
+
+/* Компоненты */
+@import url("components/animated.css");
+@import url("components/buttons.css");
+@import url("components/errors.css");
+@import url("components/fonts.css");
+@import url("components/forms.css");
+@import url("components/modals.css");
+@import url("components/navigations.css");
+@import url("components/wrappers.css");
+
+
+
+/* Страницы */
+@import url("pages/history.css");
+@import url("pages/stats.css");

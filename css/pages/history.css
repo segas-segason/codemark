@@ -1,0 +1,46 @@
+/* Страница История печати маркировки */
+.history {
+    box-sizing: border-box;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.history__message {
+    text-align: center;
+}
+
+.history--filled {
+    background: var(--white);
+    border-radius: var(--boder-radius);
+    display: grid;
+    gap: 30px;
+    padding: 50px;
+}
+
+.history__list {
+    display: grid;
+    gap: 5px;
+}
+
+.history__item {
+    align-items: center;
+    border-radius: var(--boder-radius);
+    border: var(--border) var(--lightgrey);
+    color: var(--darkgrey);
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(5, 1fr) 1fr auto;
+    padding: 20px 110px 20px 25px;
+
+    &:first-of-type {
+        border: none;
+        color: var(--black);
+        background-color: var(--white);
+        box-shadow: var(--box-shadow-small);
+        transform: scale(1.02);
+    }
+}
+
+.history__cell {
+    white-space: nowrap;
+}

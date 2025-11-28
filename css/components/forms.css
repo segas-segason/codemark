@@ -1,0 +1,59 @@
+/* Форма авторизации и форма для печати*/
+.form {
+    background-color: var(--white);
+    border-radius: var(--boder-radius);
+    box-shadow: var(--box-shadow-small);
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 450px;
+    padding: 50px;
+}
+
+.form__input,
+.form__select {
+    border-radius: var(--boder-radius);
+    border: var(--border) var(--lightgrey);
+    box-sizing: border-box;
+    color: var(--black);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-regular);
+    padding: 18px;
+    transition: var(--transition-border);
+    width: 100%;
+
+    &:hover,
+    &:focus {
+        border-color: var(--grey);
+        outline: none;
+    }
+}
+
+.form__select {
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></svg>') no-repeat right 20px center/15px var(--white);
+    cursor: pointer;
+
+    & option {
+        font-weight: var(--font-weight-regular);
+    }
+}
+
+.form__input-container {
+    display: grid;
+    grid-gap: 15px;
+    margin: 30px 0;
+}
+
+.form__input {
+    &:focus {
+        &::placeholder {
+            color: transparent;
+        }
+    }
+
+    &::placeholder {
+        color: var(--black);
+        font-weight: var(--font-weight-regular);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,31 @@
+/* Модальное окно */
+.modal {
+    align-items: center;
+    display: none;
+    height: 100%;
+    justify-content: center;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.modal__content {
+    background: var(--white);
+    border-radius: var(--boder-radius);
+    box-shadow: var(--box-shadow-small);
+    display: grid;
+    gap: 20px;
+    padding: 40px;
+}
+
+.modal__description {
+    text-align: center;
+}
+
+.modal__button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}

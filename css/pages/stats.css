@@ -1,0 +1,39 @@
+.stats {
+    box-sizing: border-box;
+    max-width: 1000px;
+    width: 100%;
+
+    .stats__title {
+        margin-bottom: 50px;
+    }
+}
+
+.stats__message {
+    text-align: center;
+}
+
+.stats--filled {
+    background: var(--white);
+    border-radius: var(--boder-radius);
+    display: flex;
+    gap: 30px;
+    padding: 50px;
+}
+
+.stats__items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.stats__block {
+    box-sizing: border-box;
+    padding: 40px 30px;
+    border-radius: var(--boder-radius);
+    background-color: var(--white);
+    box-shadow: var(--box-shadow-small);
+
+    h2 {
+        margin-bottom: 20px;
+    }
+}

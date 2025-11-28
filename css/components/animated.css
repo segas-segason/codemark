@@ -1,0 +1,95 @@
+/* Анимация контейнеров */
+.animated-container {
+    opacity: 0;
+    transform: translateY(30px);
+
+    &.active {
+        animation: fadeInUp 1s ease forwards;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Анимация меню */
+.menu {
+    &.open {
+        animation: openMenu 0.5s ease forwards;
+        display: flex;
+    }
+
+    &.close {
+        animation: closeMenu 0.5s ease forwards;
+    }
+}
+
+@keyframes openMenu {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes closeMenu {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+/* Анимация появления модального окна */
+.modal {
+    &.active {
+        display: flex;
+        animation: modalFadeIn 0.5s forwards;
+    }
+
+    &.closing {
+        animation: modalFadeOut 0.5s forwards;
+    }
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes modalFadeOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0);
+    }
+}

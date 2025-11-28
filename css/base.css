@@ -1,0 +1,28 @@
+/* Базовые стили */
+
+* {
+    font-family: var(--font-family);
+    font-size: var(--font-size-small);
+}
+
+body {
+    background-color: var(--lightgrey);
+    display: grid;
+    font-weight: var(--font-weight-regular);
+    height: 100vh;
+    place-items: center;
+}
+
+h1,
+h2 {
+    font-weight: var(--font-weight-bold);
+    text-align: center;
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+}
